@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polityka prywatności – Dziennik Tras</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <header><div class="logo">DT</div><h1>Polityka prywatności</h1></header>
+  <p class="muted">Aplikacja „Dziennik Tras” (Android, pakiet <code>com.dzienniktras.geotracker</code>).
+    Obowiązuje od 5 listopada 2026 r. Ostatnia aktualizacja: 9 grudnia 2026 r. (styl jazdy, koszty paliwa, miejsce parkowania – tylko w telefonie).</p>
+
+  <div class="card">
+    <strong>W skrócie:</strong>
+    <ul>
+      <li>Twoja trasa, postoje i kilometry są zapisywane <strong>tylko na Twoim telefonie</strong>.</li>
+      <li>Na serwer trafia wyłącznie to, co dotyczy funkcji <strong>Grupa</strong>: Twoje imię (pseudonim)
+        bieżąca pozycja i poziom baterii – i tylko wtedy, gdy należysz do grupy i masz włączone udostępnianie.</li>
+      <li>Nie wyświetlamy reklam, nie używamy narzędzi analitycznych i nie sprzedajemy danych.</li>
+      <li>Swoje dane z serwera usuniesz jednym przyciskiem w aplikacji.</li>
+      <li>Zakładka <strong>„Kierowcy”</strong> (ocenianie stylu jazdy po numerze rejestracyjnym) wymaga osobnego konta
+        (e-mail i hasło); opinie są publiczne i podpisane Twoim pseudonimem.</li>
+    </ul>
+  </div>
+
+  <h2>1. Administrator danych i kontakt</h2>
+  <p>Administratorem danych jest twórca aplikacji Dziennik Tras. Kontakt w sprawach prywatności:
+    <a href="mailto:msulikowski96@gmail.com">msulikowski96@gmail.com</a>.</p>
+
+  <h2>2. Jakie dane przetwarza aplikacja</h2>
+  <h3>a) Dane zapisywane tylko na telefonie</h3>
+  <ul>
+    <li><strong>Lokalizacja (dokładna, także w tle)</strong> – punkty GPS trasy, gdy włączysz śledzenie dnia
+      przyciskiem START. Aplikacja zbiera lokalizację także wtedy, gdy jest zamknięta lub nieużywana,
+      dopóki śledzenie dnia nie zostanie zatrzymane przyciskiem STOP.</li>
+    <li>Wykryte podróże, postoje, odwiedzone miejsca, Twoje notatki i punkty, stany licznika pojazdu.</li>
+    <li>Ocena stylu jazdy (liczona w telefonie z prędkości w punktach trasy), ustawienia spalania i ceny paliwa
+      oraz miejsce parkowania („Gdzie stoi auto”) – zapisywane po rozłączeniu z Bluetooth wybranego auta
+      albo ręcznie.</li>
+    <li>Zdjęcia, które sam wybierzesz do utworzenia trasy (aplikacja odczytuje z nich lokalizację).</li>
+  </ul>
+  <p>Te dane nie są wysyłane na żaden nasz serwer. Możesz je wyeksportować (GPX, KML, CSV) lub usunąć
+    w aplikacji; odinstalowanie aplikacji usuwa je z telefonu.</p>
+
+  <h3>b) Dane funkcji „Grupa” (serwer)</h3>
+  <p>Jeśli utworzysz grupę lub dołączysz do niej, na serwerze zapisywane są:</p>
+  <ul>
+    <li>losowy identyfikator telefonu i skrót (hash) sekretnego klucza tego telefonu – służą do
+      uwierzytelnienia, nie identyfikują Cię osobiście;</li>
+    <li>imię lub pseudonim, który podasz;</li>
+    <li>przynależność do grup (nazwa grupy, kod zaproszenia);</li>
+    <li>gdy masz włączone udostępnianie i śledzenie: <strong>ostatnia pozycja</strong> (szerokość i długość
+      geograficzna, dokładność, prędkość, kierunek) i czas jej wysłania – aktualizowana co ok. 15 sekund.
+      Serwer przechowuje tylko ostatnią pozycję, nie historię tras.</li>
+    <li>wraz z pozycją: <strong>poziom baterii</strong> telefonu i informacja, czy się ładuje – żeby grupa
+      wiedziała, dlaczego ktoś może zniknąć z mapy;</li>
+    <li>stan alarmu <strong>SOS</strong>, jeśli go wyślesz (wygasa po 2 godzinach lub po odwołaniu);</li>
+    <li><strong>miejsca grupy</strong> dodane przez członków (nazwa, np. „Dom”, punkt na mapie i promień)
+      oraz to, czy jesteś teraz w którymś z nich;</li>
+    <li><strong>zdarzenia grupy</strong>: przyjazd do miejsca grupy, wyjazd z niego i spadek baterii poniżej 15%
+      (kto, kiedy, które miejsce) – przechowywane najwyżej 7 dni.</li>
+  </ul>
+  <p>Te dane widzą wyłącznie osoby należące do tej samej grupy. Po wyłączeniu udostępniania Twoja ostatnia
+    pozycja jest natychmiast usuwana z serwera.</p>
+
+  <h3>c) Dane zakładki „Kierowcy” (serwer)</h3>
+  <p>Jeśli założysz konto w zakładce „Kierowcy”, na serwerze zapisywane są:</p>
+  <ul>
+    <li>adres e-mail, pseudonim i skrót (hash) hasła – do logowania; e-mail nie jest nikomu pokazywany;</li>
+    <li>opcjonalnie numer rejestracyjny Twojego pojazdu – żebyś widział(a), jak oceniają Cię inni
+      (własnego numeru nie da się ocenić);</li>
+    <li>wystawione przez Ciebie oceny: numer rejestracyjny, ocena 1–5, komentarz i data – są <strong>publiczne</strong>
+      i podpisane Twoim pseudonimem;</li>
+    <li>zgłoszenia opinii, które naruszają zasady (opinia zgłoszona 3 razy jest ukrywana).</li>
+  </ul>
+  <p>Numer rejestracyjny może być daną osobową, dlatego zasady zabraniają podawania w opiniach imion, telefonów,
+    adresów i innych danych osobowych oraz wulgaryzmów i oskarżeń. Aplikacja nie pokazuje żadnych danych właściciela
+    pojazdu. Konto wraz ze wszystkimi Twoimi opiniami usuniesz w zakładce „Kierowcy” → Profil → „Usuń konto i opinie”.
+    Właściciel pojazdu może poprosić o usunięcie opinii o swoim numerze, pisząc na adres podany w punkcie 1.</p>
+
+  <h2>3. Podmioty przetwarzające (dostawcy usług)</h2>
+  <ul>
+    <li><strong>Supabase</strong> (serwer funkcji Grupa, centrum danych we Frankfurcie, UE) – przechowuje dane
+      opisane w punkcie 2b.</li>
+    <li><strong>Cloudflare</strong> (Workers i baza D1) – serwer zakładki „Kierowcy”, przechowuje dane opisane w punkcie 2c.</li>
+    <li><strong>MapTiler</strong> (mapy i wyszukiwanie adresów, dane OpenStreetMap) – aplikacja pobiera kafelki
+      mapy dla oglądanego obszaru oraz wysyła współrzędne lub wpisany adres, aby ustalić nazwę miejsca.</li>
+    <li><strong>OSRM / OpenStreetMap</strong> – tylko gdy sam włączysz na mapie opcję dopasowania trasy do dróg,
+      punkty trasy są wysyłane do usługi wyznaczania dróg.</li>
+  </ul>
+  <p>Wszystkie połączenia są szyfrowane (HTTPS).</p>
+
+  <h2>4. Cel i podstawa przetwarzania</h2>
+  <p>Dane przetwarzamy wyłącznie w celu działania funkcji aplikacji, z których korzystasz (art. 6 ust. 1
+    lit. b RODO – świadczenie usługi), a udostępnianie pozycji grupie – na podstawie Twojej zgody wyrażonej
+    przez włączenie udostępniania (art. 6 ust. 1 lit. a RODO), którą możesz w każdej chwili wycofać.</p>
+
+  <h2>5. Jak długo przechowujemy dane</h2>
+  <ul>
+    <li>Dane na telefonie – do czasu ich usunięcia przez Ciebie lub odinstalowania aplikacji.</li>
+    <li>Dane funkcji Grupa – do czasu opuszczenia grupy / usunięcia danych przyciskiem w aplikacji;
+      pozycja – do wyłączenia udostępniania; zdarzenia grupy – najwyżej 7 dni (po opuszczeniu grupy
+      Twoje zdarzenia w niej są usuwane od razu). Puste grupy są usuwane automatycznie.</li>
+    <li>Konto „Kierowcy” i opinie – do usunięcia konta przez Ciebie albo usunięcia opinii na żądanie.</li>
+  </ul>
+
+  <h2>6. Twoje prawa</h2>
+  <p>Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia,
+    sprzeciwu oraz wycofania zgody, a także skargi do Prezesa Urzędu Ochrony Danych Osobowych.
+    Jak usunąć dane – zobacz <a href="/usun-dane/">instrukcję</a>.</p>
+
+  <h2>7. Uprawnienia aplikacji</h2>
+  <ul>
+    <li><strong>Lokalizacja (także w tle)</strong> – zapis trasy dnia i udostępnianie pozycji grupie.</li>
+    <li><strong>Powiadomienia</strong> – stałe powiadomienie podczas śledzenia oraz powiadomienia z grupy
+      (SOS, przyjazdy i wyjazdy, niski poziom baterii).</li>
+    <li><strong>Wyświetlanie nad innymi aplikacjami</strong> – opcjonalny mini-pasek z prędkością i pauzą.</li>
+    <li><strong>Uruchamianie po starcie telefonu</strong> – wznowienie trwającego zapisu dnia po restarcie.</li>
+    <li><strong>Urządzenia w pobliżu (Bluetooth)</strong> – tylko jeśli włączysz „Start z samochodem”: aplikacja
+      rozpoznaje połączenie telefonu z wybranym samochodem i sama zaczyna zapis dnia. Nazwa i adres wybranego
+      urządzenia są zapisywane wyłącznie na telefonie; aplikacja nie wyszukuje innych urządzeń.</li>
+  </ul>
+
+  <h2>8. Dzieci</h2>
+  <p>Aplikacja nie jest skierowana do dzieci poniżej 13 lat.</p>
+
+  <h2>9. Zmiany polityki</h2>
+  <p>O istotnych zmianach poinformujemy w aplikacji lub na tej stronie, podając datę aktualizacji.</p>
+
+  <p class="muted"><a href="/">Dziennik Tras</a></p>
+</main>
+</body>
+</html>
